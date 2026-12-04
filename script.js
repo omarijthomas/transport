@@ -3,11 +3,11 @@
   Change the sample details below, then save and redeploy the website.
 */
 const SITE_CONFIG = {
-  phoneDisplay: "(555) 123-4567",
-  phoneLink: "+15551234567",
-  email: "info@faithcaretransportation.com",
-  serviceArea: "Jackson, MS and surrounding areas",
-  address: "Jackson, Mississippi"
+  phoneDisplay: "(540) 938-4557",
+  phoneLink: "+15409384557",
+  email: "faithcare.transit@gmail.com",
+  serviceArea: "Alexandria, Charlottesville, Fairfax, Falls Church, Fredericksburg, Manassas and Manassas Park",
+  address: "Locust Grove, VA"
 };
 
 document.querySelectorAll("[data-phone]").forEach(el => el.textContent = SITE_CONFIG.phoneDisplay);
